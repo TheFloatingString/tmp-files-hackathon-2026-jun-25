@@ -20,7 +20,7 @@
         "latitude": 48.8934,
         "longitude": 2.3488
       },
-      "capacity": 30,
+      "capacity": 0,
       "city": "Valmy",
       "country": "France",
       "last_modified": {
@@ -34,7 +34,7 @@
         "latitude": 1.3521,
         "longitude": 103.8198
       },
-      "capacity": 80,
+      "capacity": 0,
       "city": "Singapore",
       "country": "Singapore",
       "last_modified": {
