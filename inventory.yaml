@@ -1,0 +1,42 @@
+inventory:
+  - name: "Laptop X1"
+    state: "working"
+    current_office_location: "HQ"
+    last_modified:
+      timestamp: "2026-06-25T14:30:00Z"
+      unique_id: "a1b2c3d4-5678-90ef-ghij-klmnopqrstuv"
+
+  - name: "Printer P45"
+    state: "broken"
+    current_office_location: "VALMY"
+    last_modified:
+      timestamp: "2026-06-24T09:15:00Z"
+      unique_id: "b2c3d4e5-6789-01fg-hijk-lmnopqrstuvw"
+
+  - name: "Monitor U27"
+    state: "working"
+    current_office_location: "SINGAPORE"
+    last_modified:
+      timestamp: "2026-06-23T16:45:00Z"
+      unique_id: "c3d4e5f6-7890-12gh-ijkl-mnopqrstuvwx"
+
+  - name: "Keyboard K80"
+    state: "working"
+    current_office_location: "NYC"
+    last_modified:
+      timestamp: "2026-06-22T11:20:00Z"
+      unique_id: "d4e5f6g7-8901-23hi-jklm-nopqrstuvwxy"
+
+  - name: "Mouse M50"
+    state: "broken"
+    current_office_location: "MUNICH"
+    last_modified:
+      timestamp: "2026-06-21T08:30:00Z"
+      unique_id: "e5f6g7h8-9012-34ij-klmn-opqrstuvwxyz"
+
+  - name: "Server R70"
+    state: "working"
+    current_office_location: "SF"
+    last_modified:
+      timestamp: "2026-06-20T15:00:00Z"
+      unique_id: "f6g7h8i9-0123-45jk-lmno-pqrstuvwxyza"
